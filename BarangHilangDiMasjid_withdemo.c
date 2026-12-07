@@ -15,6 +15,34 @@ struct Barang {
 struct Barang data[MAX];
 int jumlah = 0;
 
+// Mengisi 5 data contoh untuk demonstrasi
+void isiDataContoh() {
+    struct Barang contoh[5] = {
+        {"Dompet", "Kulit warna hitam, ada kartu pelajar",
+         "Selasar masjid", "01-12-2026", "Budi", 1},
+
+        {"Mukena", "Warna putih, ada renda di tepi",
+         "Lantai 2 masjid", "02-12-2026", "Siti", 2},
+
+        {"Kunci Motor", "Gantungan kunci bentuk bola",
+         "Area parkir", "03-12-2026", "Andi", 1},
+
+        {"HP Samsung", "Casing biru, layar retak di pojok",
+         "Saf pertama", "04-12-2026", "Rina", 1},
+
+        {"Sandal", "Merek Swallow warna hijau",
+         "Selasar", "05-12-2026", "Dedi", 2}
+    };
+
+    int i;
+
+    for (i = 0; i < 5; i++) {
+        data[i] = contoh[i];
+    }
+
+    jumlah = 5;
+}
+
 // Fungsi input teks
 void bacaTeks(char teks[], int ukuran, const char *pesan) {
     int i;
@@ -273,6 +301,8 @@ void cariBarang() {
 int main() {
     int pilihan;
 
+    isiDataContoh();
+
     do {
         printf("\n====================================\n");
         printf("   SISTEM BARANG HILANG DI MASJID\n");
@@ -323,4 +353,3 @@ int main() {
 
     return 0;
 }
-
