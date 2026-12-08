@@ -4,7 +4,7 @@
 **Kelas:** MKB 1B
 **Mata kuliah:** Algoritma dan Pemrograman
 
-**Video presentasi:** [TEMPEL LINK VIDEO YOUTUBE / INSTAGRAM / GOOGLE DRIVE DI SINI]
+**Video presentasi:** https://drive.google.com/file/d/1HzxsbSL87kabIc3cVf-HSIPgzRj9GGx3/view?usp=drivesdk
 
 ---
 
