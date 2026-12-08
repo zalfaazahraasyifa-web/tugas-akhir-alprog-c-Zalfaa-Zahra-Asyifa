@@ -1,8 +1,6 @@
 #include <stdio.h>
 
 #define MAX 20
-
-// Struktur data barang
 struct Barang {
     char nama[50];
     char ciri[100];
@@ -15,7 +13,7 @@ struct Barang {
 struct Barang data[MAX];
 int jumlah = 0;
 
-// Mengisi 5 data contoh untuk demonstrasi
+// 5 data contoh untuk demonstrasi
 void isiDataContoh() {
     struct Barang contoh[5] = {
         {"Dompet", "Kulit warna hitam, ada kartu pelajar",
@@ -43,7 +41,6 @@ void isiDataContoh() {
     jumlah = 5;
 }
 
-// Fungsi input teks
 void bacaTeks(char teks[], int ukuran, const char *pesan) {
     int i;
     int c;
@@ -75,7 +72,6 @@ void bacaTeks(char teks[], int ukuran, const char *pesan) {
     } while (teks[0] == '\0');
 }
 
-// Fungsi input angka
 int bacaAngka(const char *pesan) {
     char baris[100];
     int angka;
@@ -97,7 +93,6 @@ int bacaAngka(const char *pesan) {
     }
 }
 
-// Fungsi membandingkan nama barang
 int bandingNama(const char a[], const char b[]) {
     int i = 0;
     char x, y;
@@ -126,7 +121,6 @@ int bandingNama(const char a[], const char b[]) {
     return 1;
 }
 
-// 1. Menambahkan data barang
 void tambahBarang() {
 
     if (jumlah >= MAX) {
@@ -170,7 +164,6 @@ void tambahBarang() {
     printf("\nData barang berhasil ditambahkan!\n");
 }
 
-// 2. Menampilkan seluruh data barang
 void tampilBarang() {
     int i;
 
@@ -200,7 +193,6 @@ void tampilBarang() {
     printf("\nJumlah seluruh barang: %d\n", jumlah);
 }
 
-// 3. Laporan jumlah barang
 void laporanBarang() {
     int i;
     int belum = 0;
@@ -227,7 +219,7 @@ void laporanBarang() {
     printf("Sudah diambil : %d\n", sudah);
 }
 
-// 4. Mengurutkan data (Bubble Sort)
+//bubbleshort
 void urutkanBarang() {
     int i, j;
     struct Barang sementara;
@@ -255,8 +247,6 @@ void urutkanBarang() {
 
     tampilBarang();
 }
-
-// 5. Mencari data (Linear Search)
 void cariBarang() {
     char cari[50];
     int i;
@@ -296,8 +286,6 @@ void cariBarang() {
         printf("\nBarang tidak ditemukan!\n");
     }
 }
-
-// Program utama
 int main() {
     int pilihan;
 
