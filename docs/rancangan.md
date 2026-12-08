@@ -94,75 +94,79 @@ flowchart TD
 
 ## 5. Rancangan Algoritma (Pseudocode)
 
-**Tambah barang**
+DEKLARASI:
+    array namaBarang
+    array namaPemilik
+    array keterangan
+    integer jumlahData = 5
+    integer pilihan
+    integer i
+    integer ditemukan
 
-```
-jika jumlah >= MAX
-    tampilkan "Penyimpanan penuh" dan berhenti
-baca nama, ciri, lokasi, tanggal, pemilik   (tidak boleh kosong)
-ulangi
-    baca status
-    jika status bukan 1 atau 2, tampilkan pesan kesalahan
-sampai status 1 atau 2
-jumlah = jumlah + 1
-```
+DESKRIPSI:
 
-**Tampilkan barang**
+MULAI
 
-```
-jika jumlah = 0, tampilkan "Belum ada data" dan berhenti
-untuk i dari 0 sampai jumlah-1
-    tampilkan semua atribut data[i], status ditulis dalam kata
-tampilkan jumlah seluruh barang
-```
+    Inisialisasi 5 data barang contoh
 
-**Laporan**
+    ULANGI
+        Tampilkan "MENU UTAMA"
+        Tampilkan "1. Tambah Barang"
+        Tampilkan "2. Tampilkan Barang"
+        Tampilkan "3. Laporan Barang"
+        Tampilkan "4. Urutkan Barang"
+        Tampilkan "5. Cari Barang"
+        Tampilkan "6. Selesai"
 
-```
-jika jumlah = 0, tampilkan "Belum ada data" dan berhenti
-belum = 0, sudah = 0
-untuk i dari 0 sampai jumlah-1
-    jika status = 1, belum = belum + 1
-    jika tidak, sudah = sudah + 1
-tampilkan jumlah, belum, dan sudah
-```
+        Input pilihan
 
-**Urutkan (Bubble Sort)**
+        JIKA pilihan = 1 MAKA
+            Input nama barang
+            Input nama pemilik
+            Input keterangan
+            Simpan data ke dalam array
+            jumlahData = jumlahData + 1
 
-```
-jika jumlah = 0, tampilkan "Belum ada data" dan berhenti
-untuk i dari 0 sampai jumlah-2
-    untuk j dari 0 sampai jumlah-i-2
-        jika bandingNama(data[j].nama, data[j+1].nama) > 0
-            tukar data[j] dan data[j+1]
-tampilkan pesan berhasil dan seluruh data
-```
+        JIKA TIDAK, JIKA pilihan = 2 MAKA
+            UNTUK i = 0 SAMPAI jumlahData - 1
+                Tampilkan namaBarang[i]
+                Tampilkan namaPemilik[i]
+                Tampilkan keterangan[i]
+            SELESAI UNTUK
 
-**Cari (Linear Search)**
+        JIKA TIDAK, JIKA pilihan = 3 MAKA
+            Hitung jumlah seluruh data
+            Tampilkan laporan barang
 
-```
-jika jumlah = 0, tampilkan "Belum ada data" dan berhenti
-baca kata kunci
-ketemu = 0
-untuk i dari 0 sampai jumlah-1
-    jika bandingNama(data[i].nama, kata kunci) = 0
-        tampilkan data[i]
-        ketemu = 1
-jika ketemu = 0, tampilkan "Barang tidak ditemukan"
-```
+        JIKA TIDAK, JIKA pilihan = 4 MAKA
+            Urutkan data barang berdasarkan nama
+            Tampilkan data yang sudah diurutkan
 
-**Perbandingan nama**
+        JIKA TIDAK, JIKA pilihan = 5 MAKA
+            Input nama barang yang dicari
+            ditemukan = 0
 
-```
-bandingNama(a, b):
-    selama a dan b belum habis
-        ubah huruf besar (A-Z) menjadi kecil
-        jika huruf a < huruf b, kembalikan -1
-        jika huruf a > huruf b, kembalikan 1
-    jika keduanya habis bersamaan, kembalikan 0
-    jika a habis lebih dulu, kembalikan -1
-    selain itu, kembalikan 1
-```
+            UNTUK i = 0 SAMPAI jumlahData - 1
+                JIKA namaBarang[i] = barang yang dicari MAKA
+                    Tampilkan data barang
+                    ditemukan = 1
+                AKHIR JIKA
+            SELESAI UNTUK
+
+            JIKA ditemukan = 0 MAKA
+                Tampilkan "Barang tidak ditemukan"
+            AKHIR JIKA
+
+        JIKA TIDAK, JIKA pilihan = 6 MAKA
+            Tampilkan "Program selesai"
+
+        SELAIN ITU
+            Tampilkan "Pilihan tidak tersedia"
+
+    SAMPAI pilihan = 6
+
+SELESAI
+
 
 ## 6. Rancangan Pembagian Fungsi
 

@@ -3,8 +3,8 @@
 **Nama lengkap:** Zalfaa Zahra Asyifa
 **Kelas:** MKB 1B
 **Mata kuliah:** Algoritma dan Pemrograman
+**Video presentasi:** https://drive.google.com/file/d/1HzxsbSL87kabIc3cVf-HSIPgzRj9GGx3/view?usp=drivesdk
 
-**Video presentasi:** [TEMPEL LINK VIDEO YOUTUBE / INSTAGRAM / GOOGLE DRIVE DI SINI]
 
 ## Lingkungan Pengujian
 
@@ -75,6 +75,7 @@ Kode akhir:
     void bacaTeks(char teks[], int ukuran, const char *pesan) {
 
 Cuplikan kode sebelum perbaikan tidak tersimpan.
+
 - **Error pada fungsi bacaTeks**
 
 **Tanggal / tahap:** 05 Desember 2026, tahap pengembangan
